@@ -1,5 +1,5 @@
-## SPRINT13_S13.01_PROJECTE_FINAL
-(Integració efectiva de tecnologies i metodologies específiques de l'anàlisi de dades, per a l'extracció, neteja, anàlisi, modelatge i visualització de dades)  
+## The Shuffle Paradox: Music Consumption Analysis — Final Project, IT Academy
+(documentation of investigation process and resulting conclusions of this project highlighting the integration of data analytics technologies and methodologies for data extraction, cleaning, analysis, modeling, and visualization)  
 ___
 
 # The Shuffle Paradox: 
