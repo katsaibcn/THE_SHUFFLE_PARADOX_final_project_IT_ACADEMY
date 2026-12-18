@@ -11,6 +11,10 @@ This project ingests, cleans, and enriches data from a local music library and S
 
 ___  
 ### 🎵 Try the Track Selector 🎵
+An interactive mood-grid tool, mapping the top 200 streamed tracks by valence/positivity and energy (colour-coded by genre), where size of bubble indicates number of plays and clicking on any bubble opens the song directly in Spotify.  
+  
+... regaining intentionality, tool reminiscent of early 2000's i-tunes Musicovery plugin.  
+  
 Download [`interactive/top200plays_selector.html`](https://github.com/katsaibcn/THE_SHUFFLE_PARADOX_final_project_IT_ACADEMY/blob/main/interactive/top200plays_selector.html) to your computer (open the file, then click **Download raw file**), then double-click it to open in Chrome or any modern browser. 
 ___ 
 
